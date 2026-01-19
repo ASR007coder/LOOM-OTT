@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOOM - Browse</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <span class="loom-logo">LOOM</span> 
+            <i class="fa-solid fa-xmark close-icon" onclick="toggleSidebar()"></i>
+        </div>
+
+        <div class="sidebar-links">
+            <a href="javascript:void(0)" class="menu-item" onclick="togglePlanDetails()">
+                <i class="fa-solid fa-gem"></i> My Plans 
+                <i class="fa-solid fa-chevron-down" id="plan-chevron" style="margin-left: auto;"></i>
+            </a>
+            <div id="plan-details-slide" class="plan-submenu">
+                <p id="display-plan-name">Loading...</p>
+                <p id="display-plan-expiry"></p>
+                <a href="../Payment/payment.html" class="change-plan-link">Change Plan</a>
+            </div>
+
+            <a href="#" class="menu-item"><i class="fa-solid fa-clock-rotate-left"></i> Watch History</a>
+            
+            <div class="sidebar-footer">
+                <a href="javascript:void(0)" onclick="logout()" class="menu-item logout-btn">
+                    <i class="fa-solid fa-right-from-bracket"></i> Logout
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <i class="fa-solid fa-bars hamburger" onclick="toggleSidebar()"></i>
+            <span class="loom-logo">LOOM</span> </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div id="catalog-container"></div>
+    </main>
+
+    <script src="guard.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>

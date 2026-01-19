@@ -1,0 +1,197 @@
+/* --- Global Styles --- */
+body {
+    margin: 0;
+    background-color: #111;
+    color: white;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    padding: 20px 4%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.9), transparent);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.hamburger {
+    font-size: 26px;
+    cursor: pointer;
+    margin-right: 25px;
+    transition: 0.2s;
+}
+
+.hamburger:hover { color: #e50914; }
+.logo { width: 110px; }
+
+/* --- Sidebar Drawer --- */
+.sidebar {
+    position: fixed;
+    left: -300px; /* Hidden */
+    top: 0;
+    width: 280px;
+    height: 100%;
+    background: #000;
+    z-index: 1000;
+    transition: 0.4s ease;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 10px 0 20px rgba(0,0,0,0.5);
+}
+
+.sidebar.active {
+    left: 0; /* Shown */
+}
+
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.close-icon { font-size: 24px; cursor: pointer; }
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #b3b3b3;
+    text-decoration: none;
+    padding: 15px 10px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.menu-item:hover { color: white; background: #333; border-radius: 5px; }
+
+.sidebar-footer { margin-top: auto; padding-bottom: 20px; }
+
+.logout-btn { 
+    color: #e50914 !important; 
+    border-top: 1px solid #333; 
+    padding-top: 20px; 
+}
+
+/* --- Genre Sections & Movie Rows --- */
+.main-content {
+    padding-top: 20px;
+}
+
+.genre-section {
+    padding: 20px 4%;
+}
+
+.genre-title {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #e5e5e5;
+    font-weight: bold;
+}
+
+.movie-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 movies per row */
+    gap: 15px;
+}
+/* Container for the whole card */
+.movie-card {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+/* The Image */
+.movie-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* The Movie Title Text */
+.movie-title-text {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #e5e5e5;
+    font-weight: 500;
+    text-align: left;
+    /* This prevents long names from breaking the grid row */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; 
+}
+
+/* Hover effects */
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+.movie-card:hover .movie-title-text {
+    color: #fff;
+}
+/* Submenu container (Hidden by default) */
+.plan-submenu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    background: #141414;
+    padding: 0 40px; /* Aligns with icons above */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* When active, this grows to show content */
+.plan-submenu.open {
+    max-height: 200px;
+    padding: 15px 40px;
+    border-left: 3px solid #e50914;
+    margin-bottom: 10px;
+}
+
+.plan-submenu p {
+    margin: 0;
+    font-size: 14px;
+    color: #fff;
+}
+
+#display-plan-expiry {
+    color: #888;
+    font-size: 12px;
+}
+
+.change-plan-link {
+    color: #e50914;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.change-plan-link:hover { text-decoration: underline; }
+
+/* Rotating Chevron */
+#plan-chevron { transition: transform 0.3s; }
+.rotate-chevron { transform: rotate(180deg); }
+
+.loom-logo {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #E50914; /* Netflix Red */
+    font-weight: bold;
+    font-size: 24px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+/* Adjust size specifically for the sidebar if needed */
+.sidebar-header .loom-logo {
+    font-size: 28px;
+}

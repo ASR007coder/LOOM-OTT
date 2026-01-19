@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Loom - Login</title>
+</head>
+<body>
+    <div class="auth-card">
+        <h1>Sign In</h1>
+        
+        <input type="text" id="phone" placeholder="Phone Number">
+        
+        <div class="password-wrapper">
+            <input type="password" id="pass" placeholder="Password" minlength="8" maxlength="16">
+            <i class="fa-solid fa-eye eye-icon" id="toggleIcon" onclick="togglePassword('pass', 'toggleIcon')"></i>
+        </div>
+        
+        <small style="color: #b3b3b3; display: block; margin-bottom: 15px;">Password must be 8-16 characters.</small>
+
+        <button onclick="login()">Sign In</button>
+        
+        <div class="footer-link">
+            New to Loom? <a href="register.html"><b>Sign up now.</b></a>
+        </div>
+    </div>
+
+    <script src="js/login.js"></script>
+    <script>
+        // Inline script for the toggle logic
+        function togglePassword(inputId, iconId) {
+            const passwordInput = document.getElementById(inputId);
+            const icon = document.getElementById(iconId);
+            
+            if (passwordInput.type === "password") {
+                passwordInput.type = "text";
+                icon.classList.remove("fa-eye");
+                icon.classList.add("fa-eye-slash");
+            } else {
+                passwordInput.type = "password";
+                icon.classList.remove("fa-eye-slash");
+                icon.classList.add("fa-eye");
+            }
+        }
+    </script>
+</body>
+</html>

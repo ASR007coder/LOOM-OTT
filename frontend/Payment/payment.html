@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOOM - Choose Your Plan</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="main-title">Choose the plan that's right for you</h1>
+        
+        <div class="plans-grid">
+            <div class="plan-card" onclick="selectPlan('Monthly', 199, 1)">
+                <h3>Monthly</h3>
+                <div class="price">₹199<span>/mo</span></div>
+                <div class="features">
+                    <p>720p Resolution</p>
+                    <p>Good Video Quality</p>
+                    <p>Watch on 1 Screen</p>
+                </div>
+                <button class="select-btn">Select</button>
+            </div>
+
+            <div class="plan-card" onclick="selectPlan('Quarterly', 170, 3)">
+                <h3>Quarterly</h3>
+                <div class="price">₹170<span>/mo</span></div>
+                <p class="billing-text">Billed ₹510 every 3 months</p>
+                <div class="features">
+                    <p>1080p Resolution</p>
+                    <p>Better Video Quality</p>
+                    <p>Watch on 2 Screens</p>
+                </div>
+                <button class="select-btn">Select</button>
+            </div>
+
+            <div class="plan-card popular" onclick="selectPlan('Half-Yearly', 150, 6)">
+                <div class="popular-badge">Most Popular</div>
+                <h3>Half-Yearly</h3>
+                <div class="price">₹150<span>/mo</span></div>
+                <p class="billing-text">Billed ₹900 every 6 months</p>
+                <div class="features">
+                    <p>4K + HDR Resolution</p>
+                    <p>Premium Video Quality</p>
+                    <p>Watch on 4 Screens</p>
+                </div>
+                <button class="select-btn">Select</button>
+            </div>
+
+            <div class="plan-card" onclick="selectPlan('Yearly', 99, 12)">
+                <h3>Yearly</h3>
+                <div class="price">₹99<span>/mo</span></div>
+                <p class="billing-text">Billed ₹1188 every year</p>
+                <div class="features">
+                    <p>All Ultra HD Features</p>
+                    <p>Offline Downloads</p>
+                    <p>Watch on all Devices</p>
+                </div>
+                <button class="select-btn">Select</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="payment.js"></script>
+</body>
+</html>

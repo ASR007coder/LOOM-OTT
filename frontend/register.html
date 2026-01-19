@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>LOOM - Register</title>
+</head>
+<body>
+    <div class="auth-card">
+        <h1>Register</h1>
+        
+        <input type="text" id="fname" placeholder="First Name">
+        <input type="text" id="mname" placeholder="Middle Name (Optional)">
+        <input type="text" id="lname" placeholder="Last Name">
+        
+        <input type="text" id="phone" placeholder="Phone Number">
+        <input type="text" id="country" placeholder="Country">
+        <input type="text" id="state" placeholder="State">
+        <input type="number" id="age" placeholder="Age">
+
+        <div class="password-wrapper">
+            <input type="password" id="pass" placeholder="Password" minlength="8" maxlength="16">
+            <i class="fa-solid fa-eye eye-icon" id="togglePass" onclick="togglePassword('pass', 'togglePass')"></i>
+        </div>
+
+        <div class="password-wrapper">
+            <input type="password" id="cpass" placeholder="Confirm Password" minlength="8" maxlength="16">
+            <i class="fa-solid fa-eye eye-icon" id="toggleCPass" onclick="togglePassword('cpass', 'toggleCPass')"></i>
+        </div>
+
+        <small style="color: #b3b3b3; display: block; margin-bottom: 15px;">Password: 8-16 characters.</small>
+        
+        <button onclick="register()">Sign Up</button>
+        
+        <div class="footer-link">
+            Already have an account? <a href="login.html"><b>Sign in now.</b></a>
+        </div>
+    </div>
+
+    <script src="js/register.js"></script>
+    <script>
+        // Toggle function shared by both password fields
+        function togglePassword(inputId, iconId) {
+            const passwordInput = document.getElementById(inputId);
+            const icon = document.getElementById(iconId);
+            
+            if (passwordInput.type === "password") {
+                passwordInput.type = "text";
+                icon.classList.replace("fa-eye", "fa-eye-slash");
+            } else {
+                passwordInput.type = "password";
+                icon.classList.replace("fa-eye-slash", "fa-eye");
+            }
+        }
+    </script>
+</body>
+</html>

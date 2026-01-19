@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle, #2b2b2b, #000);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.checkout-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 20px;
+}
+
+.summary-box {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.summary-box p {
+    font-size: 12px;
+    color: #aaa;
+    font-weight: bold;
+}
+
+.summary-box h1 {
+    color: #e50914;
+    font-size: 38px;
+}
+
+.payment-card {
+    background: rgba(255,255,255,0.06);
+    border-radius: 20px;
+    padding: 25px;
+    backdrop-filter: blur(16px);
+}
+
+.tabs {
+    display: flex;
+    gap: 6px;
+    background: #111;
+    padding: 5px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    flex: 1;
+    background: none;
+    border: none;
+    color: #888;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.tab-btn.active {
+    background: #e50914;
+    color: white;
+    font-weight: bold;
+}
+
+.method-content {
+    animation: fade 0.3s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+.pay-input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 12px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: white;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.pay-btn {
+    width: 100%;
+    padding: 15px;
+    background: #e50914;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}

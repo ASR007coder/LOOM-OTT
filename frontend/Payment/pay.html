@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Secure Checkout</title>
+    <link rel="stylesheet" href="pay.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+<div class="checkout-container">
+    <div class="summary-box">
+        <p>STEP 2 OF 2</p>
+        <h2 id="plan-display">Premium Plan</h2>
+        <h1 id="price-display">₹0</h1>
+    </div>
+
+    <div class="payment-card">
+        <div class="tabs">
+            <button class="tab-btn active" onclick="switchTab(event,'card')">Card</button>
+            <button class="tab-btn" onclick="switchTab(event,'net')">Net Banking</button>
+            <button class="tab-btn" onclick="switchTab(event,'upi')">UPI</button>
+        </div>
+
+        <div id="card-section" class="method-content">
+            <input class="pay-input" type="text" placeholder="Card Number" maxlength="16" />
+            <div class="row">
+                <input class="pay-input" type="text" placeholder="MM/YY" />
+                <input class="pay-input" type="password" placeholder="CVV" maxlength="3" />
+            </div>
+            <button class="pay-btn" type="button" onclick="processPayment()">START MEMBERSHIP</button>
+        </div>
+
+        <div id="net-section" class="method-content hidden">
+            <select class="pay-input">
+                <option>Select Bank</option>
+                <option>HDFC</option>
+                <option>SBI</option>
+                <option>ICICI</option>
+            </select>
+            <button class="pay-btn" type="button" onclick="processPayment()">PROCEED TO BANK</button>
+        </div>
+
+        <div id="upi-section" class="method-content hidden">
+            <div class="upi-box">
+                <i class="fa-solid fa-qrcode" style="font-size: 50px; margin-bottom: 10px;"></i>
+                <p class="upi-text">Scan & Pay via UPI</p>
+            </div>
+            <button class="pay-btn" type="button" onclick="processPayment()">CONFIRM UPI PAYMENT</button>
+        </div>
+    </div>
+</div>
+
+<script src="pay.js"></script>
+</body>
+</html>

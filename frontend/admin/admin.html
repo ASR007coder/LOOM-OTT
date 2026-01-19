@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>OTT Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <h2>AdminPanel</h2>
+            <nav>
+                <div class="nav-item active"><i class="fa-solid fa-house"></i> Overview</div>
+                <div class="nav-item"><i class="fa-solid fa-users"></i> User Management</div>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header>
+                <h1>Dashboard Overview</h1>
+                <p>Real-time analytics from SQLite & MongoDB</p>
+            </header>
+
+            <div class="stats-container">
+                <div class="card">
+                    <i class="fa-solid fa-users blue"></i>
+                    <div>
+                        <h3 id="stat-total">0</h3>
+                        <p>Total Registered</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-crown gold"></i>
+                    <div>
+                        <h3 id="stat-paid">0</h3>
+                        <p>Paid Members</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-user-slash red"></i>
+                    <div>
+                        <h3 id="stat-unpaid">0</h3>
+                        <p>Free Users</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-signal green"></i>
+                    <div>
+                        <h3 id="stat-login">0</h3>
+                        <p>Currently Active (Logins)</p>
+                    </div>
+                </div>
+            </div>
+            <section class="active-users-section">
+    <h2>Recently Active Users (Last 24h)</h2>
+    <div class="table-wrapper">
+        <table id="active-users-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Phone</th>
+                    <th>Location</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="active-users-list">
+                </tbody>
+        </table>
+    </div>
+</section>
+        </main>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>

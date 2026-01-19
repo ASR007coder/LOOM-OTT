@@ -1,0 +1,39 @@
+body {
+    background: #000;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Helvetica, Arial;
+}
+
+.card {
+    background: #141414;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    width: 320px;
+}
+
+.icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.success { color: #4bb543; }
+.failure { color: #e50914; }
+
+.bar {
+    height: 6px;
+    background: #333;
+    border-radius: 10px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+#fill {
+    height: 100%;
+    width: 0;
+    transition: width 3s linear;
+}

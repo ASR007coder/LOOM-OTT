@@ -1,0 +1,114 @@
+:root {
+    --bg-dark: #0f0f0f;
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --accent: #e50914; /* Netflix Red */
+    --text-dim: #b3b3b3;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-dark);
+    color: white;
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    width: 240px;
+    background: #000;
+    border-right: 1px solid #333;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+}
+
+.nav-item {
+    padding: 15px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+    margin-bottom: 5px;
+    color: var(--text-dim);
+}
+
+.nav-item:hover, .nav-item.active {
+    background: var(--card-bg);
+    color: white;
+}
+
+.nav-item i { margin-right: 10px; }
+
+/* Main Content Area */
+.content {
+    flex: 1;
+    padding: 40px;
+    overflow-y: auto;
+}
+
+header h1 { font-size: 2rem; margin-bottom: 5px; }
+header p { color: var(--text-dim); margin-bottom: 30px; }
+
+/* Stats Cards Grid */
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.card i {
+    font-size: 2.5rem;
+    margin-right: 20px;
+}
+
+.card h3 { font-size: 1.8rem; margin: 0; }
+.card p { margin: 5px 0 0; color: var(--text-dim); font-size: 0.9rem; }
+
+/* Icon Colors */
+.blue { color: #3498db; }
+.gold { color: #f1c40f; }
+.red { color: #e74c3c; }
+.green { color: #2ecc71; }
+
+.badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+.badge.premium {
+    background-color: #ffd700; /* Gold */
+    color: #333;
+}
+.badge.free {
+    background-color: #e0e0e0; /* Grey */
+    color: #666;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
